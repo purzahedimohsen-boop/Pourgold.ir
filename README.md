@@ -1,1 +1,0 @@
-# Pourgold.ir
